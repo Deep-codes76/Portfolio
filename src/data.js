@@ -54,7 +54,7 @@ export const STATIONS = [
     id: 'projects', name: 'Project Yard', tag: 'Trains I built', when: '2025 – 2026', color: '#4da3ff',
     cards: [
       { title: 'Sensai', sub: 'AI career coach', stat: '78%', statLabel: 'less first-load JavaScript', stack: 'Next.js · PostgreSQL · Gemini · Clerk',
-        live: 'https://sensai-the-ai-coach.vercel.app', code: 'https://github.com/Deep-codes76/SENSAI-THE-AI-COACH' },
+        live: 'https://sensai-fp4u.onrender.com', code: 'https://github.com/Deep-codes76/SENSAI-THE-AI-COACH' },
       { title: 'OurDiary', sub: 'Realtime collaboration', stat: '47K', statLabel: 'lines of TypeScript', stack: 'TypeScript · Supabase · Cloudinary',
         live: 'https://ourdiary-f2qa.onrender.com', code: 'https://github.com/deepanshuck-star/ourdiary' },
       { title: 'Churn Dashboard', sub: 'Customer churn analysis', stat: '50K+', statLabel: 'records processed', stack: 'Python · Scikit-learn · SQL · Power BI' },
